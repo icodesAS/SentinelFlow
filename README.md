@@ -599,6 +599,6 @@ This project is licensed under the **MIT License** — see [LICENSE](LICENSE) fo
 
 <div align="center">
 
-**Built with ❤️ by the [Innovators of AI](https://github.com/innovators-of-ai) team**
+**Built with ❤️ by the [Innovators of AI] team**
 
 </div>
